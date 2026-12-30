@@ -1,9 +1,17 @@
 # Bad USB ESP32-S3 projects
 
-This repository groups separate PlatformIO projects for ESP32-S3 USB HID experiments. Keep each demo in its own subfolder so its board profile, build settings, source, and documentation stay together.
+A collection of small PlatformIO projects for ESP32-S3 USB HID experiments. Each demo lives in its own folder with its board profile, firmware, and instructions.
 
 ## Projects
 
-- [`ubuntu-cpu-stress/`](ubuntu-cpu-stress/): opens an Ubuntu terminal through USB HID, starts one CPU worker per logical CPU on the host, and stops the workers seven seconds after the board disconnects.
+| Project | What it does |
+|---|---|
+| [Ubuntu CPU stress](ubuntu-cpu-stress/) | Types a command into Ubuntu through USB HID, loads every logical CPU, and stops the load seven seconds after the ESP32 disconnects. |
 
-Add future projects as sibling folders with their own `platformio.ini`, `src/`, and README.
+## Start here
+
+Open the project README for [Ubuntu CPU stress](ubuntu-cpu-stress/README.md). It covers the board connections, PlatformIO commands, how the host-side load works, and how to stop it.
+
+## Add another project
+
+Create a sibling folder for each new demo. Give it its own `platformio.ini`, `src/`, board profile when needed, and README. Keep generated PlatformIO output in the project’s ignored `.pio/` directory.
